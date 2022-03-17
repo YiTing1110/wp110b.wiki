@@ -22,3 +22,4 @@
     </body>
 </html>
 ```
+![basic](/image/basic.png)
