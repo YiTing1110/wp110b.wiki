@@ -22,4 +22,4 @@
     </body>
 </html>
 ```
-![basic](/image/basic.png)
+![basic](https://github.com/YiTing1110/wp110b/blob/e949c7c67b5241d52fdf8783331842b4ac695cfd/image/basic.png)
