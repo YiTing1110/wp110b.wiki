@@ -1,6 +1,4 @@
-```
-<!DOCTYPE html>
-<html>
+```html
 <!DOCTYPE html>
 <html>
     <head>
