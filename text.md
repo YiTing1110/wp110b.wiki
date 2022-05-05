@@ -29,10 +29,8 @@
     </body>
 </html>
 
-![Heading](https://github.com/YiTing1110/wp110b/blob/master/image/heading.png?raw=true)
 
 ```html
-```
 <!DOCTYPE html>
 <html>
     <head>
@@ -46,6 +44,18 @@
     </body>
 </html>
 ```
+<!DOCTYPE html>
+<html>
+    <head>
+    </head>
+    <body>
+        <!--Paragraph-->
+        <p>paragraph</p>
+        <hr> <!--horizontal line-->
+        <br> <!--line break-->
+        <p>line<br>break</p>
+    </body>
+</html>
 
 ```
 <!DOCTYPE html>
