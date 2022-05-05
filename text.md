@@ -14,7 +14,24 @@
     </body>
 </html>
 ```
+<!DOCTYPE html>
+<html>
+    <head>
+    </head>
+    <body>
+        <!--Heading-->
+        <h1>haeding 1</h1>
+        <h2>haeding 2</h2>
+        <h3>haeding 3</h3>
+        <h4>haeding 4</h4>
+        <h5>haeding 5</h5>
+        <h6>haeding 6</h6>
+    </body>
+</html>
 
+![Heading](https://github.com/YiTing1110/wp110b/blob/master/image/heading.png?raw=true)
+
+```html
 ```
 <!DOCTYPE html>
 <html>
