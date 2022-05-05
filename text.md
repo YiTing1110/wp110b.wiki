@@ -30,7 +30,7 @@
 </html>
 ```
 
-```
+```html
 <!DOCTYPE html>
 <html>
     <head>
@@ -47,7 +47,7 @@
 </html>
 ```
 
-```
+```html
 <!DOCTYPE html>
 <html>
     <head>
