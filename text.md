@@ -14,6 +14,7 @@
     </body>
 </html>
 ```
+![Heading](https://github.com/YiTing1110/wp110b/blob/master/image/heading.png)
 
 ```html
 <!DOCTYPE html>
@@ -29,6 +30,7 @@
     </body>
 </html>
 ```
+![Paragraph](https://github.com/YiTing1110/wp110b/blob/master/image/paragraph.png)
 
 ```html
 <!DOCTYPE html>
@@ -46,6 +48,7 @@
     </body>
 </html>
 ```
+![Formatting](https://github.com/YiTing1110/wp110b/blob/master/image/formatting.png)
 
 ```html
 <!DOCTYPE html>
@@ -76,3 +79,4 @@
     </body>
 </html>
 ```
+![Quotation and Citation](https://github.com/YiTing1110/wp110b/blob/master/image/quotation and citation.png)
