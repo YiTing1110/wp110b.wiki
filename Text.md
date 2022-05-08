@@ -45,6 +45,11 @@
         <p><mark>marked(highlighted)</mark></p>
         <p><del>delete</del> and <ins>inserted</ins></p>
         <p><sub>subscripted</sub> and <sup>superscripted</sup></p>
+        <pre>
+            The pre element defines preformatted text.
+        It is displayed in a fixed-width font (usually Courier),
+    and it preserves both    spaces    and    line breaks
+        </pre>
     </body>
 </html>
 ```
