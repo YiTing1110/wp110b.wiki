@@ -1,6 +1,7 @@
 ### 期末
-
-[Note 1](https://github.com/YiTing1110/wp110b/wiki/Text)
+[markdown](https://github.com/YiTing1110/wp110b/wiki/markdown)
+[text](https://github.com/YiTing1110/wp110b/wiki/Text)
+[color](https://github.com/YiTing1110/wp110b/wiki/color)
 
 ### 期中
 
