@@ -61,7 +61,9 @@
 </html>
 ```
 ![hue](https://github.com/YiTing1110/wp110b/blob/master/image/hue.png)
+
 ![saturation](https://github.com/YiTing1110/wp110b/blob/master/image/saturation.png)
+
 ![lightness](https://github.com/YiTing1110/wp110b/blob/master/image/lightness.png)
 
 ```html
