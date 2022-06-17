@@ -1,8 +1,6 @@
 ### 期末作業
 
-**First Week**
 
-**Second Week**
 
 ### 期中作業
 
@@ -12,6 +10,8 @@
 3.
 4.
 5.
+6.
+7.
 
 ### 參考資料
 * [陳鍾誠的課程社團](https://www.facebook.com/groups/ccccourse/)
