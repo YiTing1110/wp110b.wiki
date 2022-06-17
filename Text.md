@@ -33,6 +33,13 @@
 ![Paragraph](https://github.com/YiTing1110/wp110b/blob/master/image/paragraph.png)
 
 ```html
+<!--HTML comments are not displayed in the browser, 
+    but they can help document your HTML source code.-->
+    <p>Comments can be used to hide <!--parts in the middle--> of the HTML code.</p>
+```
+![comment](https://github.com/YiTing1110/wp110b/blob/master/image/comment.png)
+
+```html
 <!DOCTYPE html>
 <html>
     <head>
