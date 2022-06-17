@@ -38,3 +38,28 @@
 </html>
 ```
 ![HEX](https://github.com/YiTing1110/wp110b/blob/master/image/HEX.png)
+
+```html
+<!DOCTYPE html>
+<html>
+    <head>
+    </head>
+    <body>
+        <p style="background-color:hsl(0, 100%, 50%);">hsl(0, 100%, 50%)</p>
+        <p style="background-color:hsl(120, 100%, 50%);">hsl(120, 100%, 50%)</p>
+        <p style="background-color:hsl(240, 100%, 50%);">hsl(240, 100%, 50%)</p>
+        <p style="background-color:hsl(360, 100%, 50%);">hsl(360, 100%, 50%)</p>
+
+        <p style="background-color:hsl(0, 100%, 0%);">hsl(0, 100%, 0%)</p>
+        <p style="background-color:hsl(0, 100%, 50%);">hsl(0, 100%, 50%)</p>
+        <p style="background-color:hsl(0, 100%, 100%);">hsl(0, 100%, 100%)</p>
+
+        <p style="background-color:hsl(0, 0%, 50%);">hsl(0, 0%, 50%)</p>
+        <p style="background-color:hsl(0, 50%, 50%);">hsl(0, 50%, 50%);</p>
+        <p style="background-color:hsl(0, 100%, 50%);">hsl(0, 100%, 50%);</p>
+    </body>
+</html>
+```
+![hue](https://github.com/YiTing1110/wp110b/blob/master/image/hue.png)
+![saturation](https://github.com/YiTing1110/wp110b/blob/master/image/saturation.png)
+![lightness](https://github.com/YiTing1110/wp110b/blob/master/image/lightness.png)
