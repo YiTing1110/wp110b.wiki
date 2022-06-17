@@ -1,8 +1,8 @@
-### 期末作業
+### 期末
 
 [Note 1](https://github.com/YiTing1110/wp110b/wiki/Text)
 
-### 期中作業
+### 期中
 
 ### 習題
 1.
