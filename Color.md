@@ -63,3 +63,20 @@
 ![hue](https://github.com/YiTing1110/wp110b/blob/master/image/hue.png)
 ![saturation](https://github.com/YiTing1110/wp110b/blob/master/image/saturation.png)
 ![lightness](https://github.com/YiTing1110/wp110b/blob/master/image/lightness.png)
+
+```html
+<!DOCTYPE html>
+<html>
+    <head>
+    </head>
+    <body>
+        <p style="background-color:rgba(255, 0, 0, 1);">(255, 0, 0, 1)</p>
+        <p style="background-color:hsla(0, 100%, 50%, 1);">hsla(0, 100%, 50%, 1)</p>
+        <p style="background-color:rgba(255, 0, 0, 0.5);">rgba(255, 0, 0, 0.5)</p>
+        <p style="background-color:hsla(0, 100%, 50%, 0.5);">hsla(0, 100%, 50%, 0.5)</p>
+        <p style="background-color:rgba(255, 0, 0, 0);">rgba(255, 0, 0, 0)</p>
+        <p style="background-color:hsla(0, 100%, 50%, 0);">hsla(0, 100%, 50%, 0)</p>
+    </body>
+</html>
+```
+![alpha](https://github.com/YiTing1110/wp110b/blob/master/image/alpha.png)
