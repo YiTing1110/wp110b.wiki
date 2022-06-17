@@ -1,6 +1,6 @@
 ### 期末作業
 
-
+[Note 1](https://github.com/YiTing1110/wp110b/wiki/Text)
 
 ### 期中作業
 
