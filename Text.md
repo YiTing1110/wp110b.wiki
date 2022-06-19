@@ -95,4 +95,4 @@
     </body>
 </html>
 ```
-![Quotation and Citation](https://github.com/YiTing1110/wp110b/blob/master/image/QuotationandCitation.png)
+![Quotation and Citation](https://github.com/YiTing1110/wp110b/blob/master/image/quotation_citation.png)
