@@ -60,6 +60,8 @@
     </body>
 </html>
 ```
+![HSL](https://github.com/YiTing1110/wp110b/blob/master/image/HSL.png)
+
 ![hue](https://github.com/YiTing1110/wp110b/blob/master/image/hue.png)
 
 ![saturation](https://github.com/YiTing1110/wp110b/blob/master/image/saturation.png)
