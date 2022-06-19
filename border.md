@@ -38,3 +38,35 @@
 </html>
 ```
 ![border_style](https://github.com/YiTing1110/wp110b/blob/master/image/border_style.png)
+
+```html
+<!DOCTYPE html>
+<html>
+    <head>
+        <style>
+            .solid {border-style: solid;}
+            /*border width*/
+            #thin {border-width: thin;}
+            #medium {border-width: medium;}
+            #thick {border-width: thick;}
+            #pixel {border-width: 5px;}
+            #point {border-width: 5pt;}
+            #two_width {border-width: 10px 20px;}
+            #three_width {border-width: thin medium thick;}
+            #four_width {border-width: 5pt 10pt 15pt 20pt;}
+        </style>
+    </head>
+    <body>
+        <!--border width-->
+        <p class="solid" id="thin">thin</p>
+        <p class="solid" id="medium">medium</p>
+        <p class="solid" id="thick">thick</p>
+        <p class="solid" id="pixel">5 px</p>
+        <p class="solid" id="point">5 pt</p>
+        <p class="solid" id="two_width">10px 20px</p>
+        <p class="solid" id="three_width">thin medium thick</p>
+        <p class="solid" id="four_width">5pt 10pt 15pt 20pt</p>
+    </body>
+</html>
+```
+![border_width](https://github.com/YiTing1110/wp110b/blob/master/image/border_width.png)
