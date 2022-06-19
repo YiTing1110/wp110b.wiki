@@ -16,6 +16,7 @@
     </body>
 </html>
 ```
+![absolute unit](https://github.com/YiTing1110/wp110b/blob/master/image/absolute_unit.png)
 
 ```html
 <!DOCTYPE html>
@@ -33,3 +34,4 @@
     </body>
 </html>
 ```
+![relative unit](https://github.com/YiTing1110/wp110b/blob/master/image/relative_unit.png)
